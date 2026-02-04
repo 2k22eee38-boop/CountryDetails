@@ -1,0 +1,272 @@
+/* body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+#countries-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.country-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 22%;   
+    box-sizing: border-box;
+}
+
+
+#pagination {
+    margin-top: 30px;
+    text-align: center;
+}
+
+#pagination button {
+    margin: 10px;
+    padding: 9px 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .country-card {
+        width: 45%;  
+    }
+}
+
+@media (max-width: 480px) {
+    .country-card {
+        width: 100%;  
+    }
+}
+.country-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 22%;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.flag-box {
+    width: 120px;
+    height: 80px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.flag-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.country-name {
+    font-size: 16px;
+    margin: 0;
+} */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+
+#countries-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+
+.country-card {
+    width: 22%;               
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+    cursor: default;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.country-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+
+
+.flag-img {
+    width: 100%;
+    height: 150px;       
+    object-fit: cover;
+
+    cursor: pointer;     
+}
+
+
+
+.country-name {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+
+#pagination {
+    margin-top: 30px;
+    text-align: center;
+}
+
+#pagination button {
+    padding: 7px 12px;
+    margin: 4px;
+    border: none;
+    border-radius: 4px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+}
+
+#pagination button:hover {
+    background: #555;
+}
+
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.hidden {
+    display: none;
+}
+
+
+
+.modal-content {
+    background: white;
+    width: 350px;
+    max-width: 90%;
+
+    padding: 22px;
+    border-radius: 10px;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    animation: popup 0.25s ease;
+}
+
+@keyframes popup {
+    from {
+        transform: scale(0.85);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+#modal-body h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#modal-body p {
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+
+
+.close-top {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.close-btn {
+    margin-top: 10px;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background: #333;
+    color: white;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    background: #555;
+}
+
+#search-input {
+    width: 300px;
+    max-width: 90%;
+    padding: 10px;
+    margin: 20px auto;
+    display: block;
+
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+
+
+@media (max-width: 768px) {
+    .country-card {
+        width: 45%;   
+    }
+}
+
+@media (max-width: 480px) {
+    .country-card {
+        width: 100%;  
+    }
+}
